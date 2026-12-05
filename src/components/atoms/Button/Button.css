@@ -1,0 +1,78 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-easing-standard),
+    border-color var(--motion-duration-fast) var(--motion-easing-standard),
+    color var(--motion-duration-fast) var(--motion-easing-standard),
+    box-shadow var(--motion-duration-fast) var(--motion-easing-standard),
+    transform var(--motion-duration-fast) var(--motion-easing-standard);
+}
+
+.btn--sm { padding: 0 var(--space-3); min-height: var(--size-control-sm); font-size: var(--font-size-sm); }
+.btn--md { padding: 0 var(--space-6); min-height: var(--size-control-md); font-size: var(--font-size-base); }
+.btn--lg { padding: 0 var(--space-8); min-height: var(--size-control-lg); font-size: var(--font-size-lg); }
+.btn--full { width: 100%; }
+
+.btn--primary {
+  background: var(--color-semantic-action-primary);
+  color: var(--color-semantic-action-primary-contrast);
+  box-shadow: var(--shadow-sm);
+}
+.btn--primary:hover,
+.btn--primary.is-hover {
+  background: var(--color-semantic-action-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn--secondary {
+  background: var(--color-semantic-action-secondary);
+  color: var(--color-semantic-action-primary);
+}
+.btn--secondary:hover,
+.btn--secondary.is-hover {
+  background: var(--color-semantic-action-secondary-hover);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-semantic-text-default);
+}
+.btn--ghost:hover,
+.btn--ghost.is-hover {
+  background: var(--color-semantic-background-muted);
+}
+
+.btn--danger {
+  background: var(--color-semantic-status-error);
+  color: var(--color-primitive-white);
+}
+.btn--danger:hover,
+.btn--danger.is-hover {
+  filter: brightness(0.92);
+  transform: translateY(-1px);
+}
+
+.btn:focus-visible,
+.btn.is-focus {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.btn:disabled,
+.btn.is-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

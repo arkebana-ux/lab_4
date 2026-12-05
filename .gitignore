@@ -1,0 +1,5 @@
+node_modules/
+storybook-static/
+shots/
+*.log
+.DS_Store

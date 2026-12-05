@@ -1,0 +1,30 @@
+{
+  "name": "edukit-design-system",
+  "version": "1.1.0",
+  "description": "EduKit — дизайн-система образовательной платформы",
+  "type": "module",
+  "scripts": {
+    "build:tokens": "node style-dictionary.config.mjs",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "npm run build:tokens && storybook build -o storybook-static",
+    "deploy-storybook": "gh-pages -d storybook-static"
+  },
+  "keywords": [
+    "design-system",
+    "storybook",
+    "design-tokens",
+    "atomic-design"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@storybook/addon-a11y": "^8.6.14",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/html-vite": "^8.6.14",
+    "gh-pages": "^6.3.0",
+    "storybook": "^8.6.14",
+    "style-dictionary": "^4.3.3"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
